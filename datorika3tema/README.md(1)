@@ -1,0 +1,18 @@
+<!-- Antropocēns -->
+# 99 naktis mežā
+
+Mērķis: atrast resursus pie ugunskura ne vēlāk kā 4. gājienā, lai izdzīvotu 99 naktis mežā.
+## Noteikumi
+- Vietas: 6 vietas (mežs, upe, kalns, tīrums, būda, ugunskurs)
+- Gājienu limits: 4
+- Mērķis: atrodi resursus pie ugunskura ne vēlāk kā 4. gājienā.
+- Punkti par uzvaru: 1. gājienā 45, 2. gājienā 35, 3. gājienā 25, 4. gājienā 15 (`atlikusie * 10 + 15`).
+- Ja 4 gājienos resursus neatrod, spēle beidzas ar 0 punktiem.
+
+## Faili
+- `index.html` — spēle
+- `README.md` — spēles apraksts
+
+## Atvēršana
+- GitHub projekta lapā spied Code → Download ZIP.
+- Izpako ZIP failu un atver `index.html` pārlūkā.
